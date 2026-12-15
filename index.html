@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>
+            Tubes AKA
+        </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+        <div id="landing-page">
+            <div class="landing-box">
+                <h1>Analisis Kompleksitas Algoritma</h1>
+                <p>O(n) Naif vs O(log n) Fast Exponentiation</p>
+                <button type="button" id="btn-masuk" onclick="masukKeAplikasi()">Mulai</button>
+            </div>
+        </div>
+
+
+        <header>
+            <div class="hero">
+            <video class="bg-video" autoplay muted loop playsinline poster="fallback.jpg">
+                <source src="gambar/WhatsApp Video 2026-12-14 at 19.05.01.mp4" type="video/mp4" />
+            </video>
+            <h1>Selamat Datang di Website kami</h1>
+            <div class="content">
+            </div>
+        </div>
+            
+        </header>
+
+        <main>
+            <div id="sec_data">
+                <h4>Silahkan masukkan data</h4>
+                <input id="file" type="file" accept=".csv" onchange="bacaFileCSV()">
+                <h4 ">Pilih nominal Transkasi</h4>
+                <select id="nominal">
+                    <option>Choose</option>
+                    <option value="149.62">Transaksi #1 — $149.62</option>
+                    <option value="2.69">Transaksi #2 — $2.69</option>
+                    <option value="378.66">Transaksi #3 — $378.66</option>
+                    <option value="123.50">Transaksi #4 — $123.50</option>
+                    <option value="69.99">Transaksi #5 — $69.99</option>
+                    <option value="3.67">Transaksi #6 — $3.67</option>
+                    <option value="4.99">Transaksi #7 — $4.99</option>
+                    <option value="40.80">Transaksi #8 — $40.80</option>
+                    <option value="93.20">Transaksi #9 — $93.20</option>
+                    <option value="3.68">Transaksi #10 — $3.68</option>
+                </select>
+            </div>
+
+            <div id="sec_opsi">
+                <h5>Pilih Algoritma yang ingin digunakan</h5>
+                <button id="itr">Iteratif</button>
+                <button id="rkr">Rekursif</button>
+                <button id="bth">Perbandingan Iteratif dan Rekrusif</button>
+            </div>
+            <div id="sec_n">
+                <h5>Masukkan ukuran input n</h5>
+
+                <div class="input-container">
+                    <input id="n" class="input" name="text" type="text" type="number">
+                    <label class="label" for="input">ukuran input n</label>
+                    <div class="topline"></div>
+                    <div class="underline"></div>
+                </div>
+
+                <button id="but_eks" onclick="jalankanSimulasi()"> >   Eksekusi   <  </button>
+
+            </div>
+            <div>
+                <button type="button" id="btn-rewind" onclick="kembaliKeLanding()">↺ Kembali ke Awal</button>
+            </div>
+        </main>
+
+        <footer>
+            <div>
+                <h1>Kelompok K0NZZZ</h1>
+                <nav >
+                    <a id="contact" href=" https://wa.me/6281220544441">Contact me : 0867 6917 5545</a>
+                    <a id="youtube" href="https://youtu.be/QDia3e12czc?si=46aX8nQnMc1VpCzx">Click here to visit our Youtube Channel</a>
+                    <a id="youtube" href="https://qurancentral.com/read-quran/surah/36">يٰسٓ</a>
+                </nav>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+
+</html>
